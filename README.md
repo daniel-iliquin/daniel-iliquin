@@ -16,7 +16,7 @@ Google Earth Engine (JavaScript y Python) · QGIS · R · Python
 
 ## Proyectos
 
-- **Cacao_Mapping_GEE**: flujo de trabajo en GEE para la clasificación de cultivos de cacao (en desarrollo, se hará público al publicar los resultados).
+- **Cocoa_Mapping_GEE**: flujo de trabajo en GEE para la clasificación de cultivos de cacao (en desarrollo, se hará público al publicar los resultados).
 
 ## Contacto
 
